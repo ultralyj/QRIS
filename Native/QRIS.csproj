@@ -1,0 +1,21 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <AssemblyName>QRIS</AssemblyName>
+    <RootNamespace>Qris</RootNamespace>
+    <Nullable>disable</Nullable>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <InvariantGlobalization>true</InvariantGlobalization>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+    <LangVersion>9.0</LangVersion>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <DebugType>embedded</DebugType>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="*.cs" />
+    <Compile Include="../Assets/QRIS/Core/**/*.cs" LinkBase="Core"/>
+    <Compile Include="../Assets/QRIS/View/**/*.cs" LinkBase="View"/>
+    <Compile Include="../Assets/QRIS/Editor/Checks/*.cs" LinkBase="Checks"/>
+  </ItemGroup>
+</Project>

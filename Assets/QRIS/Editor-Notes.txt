@@ -1,0 +1,4 @@
+QRIS   /   风从海上来
+
+打开 Assets/Scenes/QRIS.unity，按 Play。
+运行时画面由 C# 动态网格、正交镜头、水彩材质与纸张后处理组成。

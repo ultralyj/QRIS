@@ -1,0 +1,26 @@
+# screen	first	length	fade in	fade out	text	bar
+Title	0	182	0	21	clean	1
+W0	31	363	32	0	clean	2
+W0	805	182	0	0	clean	4
+W0	1746	367	0	18	clean	5
+W1	802	363	16	0	clean	7
+W1	2566	184	0	21	clean	9
+W2	110	361	16	0	clean	10
+W2	1368	182	0	0	clean	12
+S2	166	179	0	16	clean	13
+W3	1448	179	13	0	clean	14
+W3	2746	184	0	20	clean	15
+S3	80	187	17	16	clean	16
+W4	294	175	18	0	clean	17
+W4	1377	179	0	0	clean	18
+W4	2400	180	0	21	clean	19
+W5	327	179	14	0	clean	20
+S5	61	182	0	16	clean	21
+W6	796	178	17	0	clean	22
+W6	1976	176	0	19	clean	23
+W7	407	188	17	0	clean	24
+W7	1611	364	0	0	clean	25
+W7	2597	182	0	17	clean	27
+W8	275	361	19	0	clean	28
+W8	2300	185	0	24	clean	30
+End	0	392	39	49	clean	31
